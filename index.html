@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中國香港智障人士體育協會乒乓球FB隊內部賽計分紙</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Microsoft JhengHei', Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #d32f2f;
+        }
+        
+        h1 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+            font-size: 2.2rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+        }
+        
+        .athlete-list {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .athlete-list h2 {
+            color: #1976d2;
+            margin-top: 0;
+            border-bottom: 2px solid #1976d2;
+            padding-bottom: 8px;
+        }
+        
+        .athlete-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
+        }
+        
+        .athlete-item {
+            background-color: #f5f5f5;
+            padding: 10px 15px;
+            border-radius: 5px;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .score-table-container {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow-x: auto;
+        }
+        
+        .score-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        
+        .score-table th {
+            background-color: #1976d2;
+            color: white;
+            text-align: center;
+            padding: 12px 8px;
+            font-weight: bold;
+        }
+        
+        .score-table td {
+            padding: 10px 8px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .score-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .score-table tr:hover {
+            background-color: #f1f8ff;
+        }
+        
+        .player-name {
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .score-input {
+            width: 50px;
+            padding: 6px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        .winner-select {
+            padding: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: white;
+            width: 120px;
+        }
+        
+        .match-number {
+            font-weight: bold;
+            color: #d32f2f;
+            background-color: #ffebee;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+        
+        .instructions {
+            background-color: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .instructions h3 {
+            margin-top: 0;
+            color: #2e7d32;
+        }
+        
+        .instructions ul {
+            margin-bottom: 0;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.9rem;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+        
+        .print-button {
+            display: block;
+            margin: 20px auto;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .print-button:hover {
+            background-color: #b71c1c;
+        }
+        
+        @media print {
+            .print-button {
+                display: none;
+            }
+            
+            body {
+                background-color: white;
+                padding: 10px;
+            }
+            
+            .athlete-list, .score-table-container {
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>中國香港智障人士體育協會乒乓球FB隊內部賽計分紙</h1>
+        <div class="subtitle">五局三勝制比賽計分表</div>
+    </div>
+    
+    <div class="athlete-list">
+        <h2>運動員名單</h2>
+        <div class="athlete-container">
+            <div class="athlete-item">1. 陳泳偲</div>
+            <div class="athlete-item">2. 陳紫漩</div>
+            <div class="athlete-item">3. 羅嘉𤋮</div>
+            <div class="athlete-item">4. 黃駿祐</div>
+            <div class="athlete-item">5. 李文灝</div>
+            <div class="athlete-item">6. 張梓賢</div>
+            <div class="athlete-item">7. 許銘賢</div>
+            <div class="athlete-item">8. 華悅恩</div>
+            <div class="athlete-item">9. ALESIVAN</div>
+            <div class="athlete-item">10. 陳永悅</div>
+            <div class="athlete-item">11. 吳家俊</div>
+            <div class="athlete-item">12. 陳澤賢</div>
+            <div class="athlete-item">13. 石振星</div>
+            <div class="athlete-item">14. 張思澈</div>
+        </div>
+    </div>
+    
+    <div class="instructions">
+        <h3>使用說明：</h3>
+        <ul>
+            <li>此計分紙適用於五局三勝制乒乓球比賽</li>
+            <li>請在相應欄位填寫每局比分（11分制）</li>
+            <li>當一方贏得三局後，比賽結束，無需填寫剩餘局數</li>
+            <li>請在「勝方」欄選擇該場比賽獲勝的運動員</li>
+            <li>可打印此頁面用於現場計分</li>
+        </ul>
+    </div>
+    
+    <div class="score-table-container">
+        <h2>比賽計分表</h2>
+        <table class="score-table">
+            <thead>
+                <tr>
+                    <th width="80">比賽編號</th>
+                    <th width="150">運動員A</th>
+                    <th width="150">運動員B</th>
+                    <th>第一局比分</th>
+                    <th>第二局比分</th>
+                    <th>第三局比分</th>
+                    <th>第四局比分</th>
+                    <th>第五局比分</th>
+                    <th width="130">勝方</th>
+                    <th width="100">備註</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- 比賽1 -->
+                <tr>
+                    <td class="match-number">1</td>
+                    <td class="player-name">陳泳偲</td>
+                    <td class="player-name">陳紫漩</td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <option value="陳泳偲">陳泳偲</option>
+                            <option value="陳紫漩">陳紫漩</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 比賽2 -->
+                <tr>
+                    <td class="match-number">2</td>
+                    <td class="player-name">羅嘉𤋮</td>
+                    <td class="player-name">黃駿祐</td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <option value="羅嘉𤋮">羅嘉𤋮</option>
+                            <option value="黃駿祐">黃駿祐</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 比賽3 -->
+                <tr>
+                    <td class="match-number">3</td>
+                    <td class="player-name">李文灝</td>
+                    <td class="player-name">張梓賢</td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <option value="李文灝">李文灝</option>
+                            <option value="張梓賢">張梓賢</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 比賽4 -->
+                <tr>
+                    <td class="match-number">4</td>
+                    <td class="player-name">許銘賢</td>
+                    <td class="player-name">華悅恩</td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <option value="許銘賢">許銘賢</option>
+                            <option value="華悅恩">華悅恩</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 比賽5 -->
+                <tr>
+                    <td class="match-number">5</td>
+                    <td class="player-name">ALESIVAN</td>
+                    <td class="player-name">陳永悅</td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <option value="ALESIVAN">ALESIVAN</option>
+                            <option value="陳永悅">陳永悅</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 比賽6 -->
+                <tr>
+                    <td class="match-number">6</td>
+                    <td class="player-name">吳家俊</td>
+                    <td class="player-name">陳澤賢</td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <option value="吳家俊">吳家俊</option>
+                            <option value="陳澤賢">陳澤賢</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 比賽7 -->
+                <tr>
+                    <td class="match-number">7</td>
+                    <td class="player-name">石振星</td>
+                    <td class="player-name">張思澈</td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <option value="石振星">石振星</option>
+                            <option value="張思澈">張思澈</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 以下為空白比賽行，供填寫其他對戰組合 -->
+                <tr>
+                    <td class="match-number">8</td>
+                    <td><input type="text" placeholder="運動員姓名" style="width:100%;"></td>
+                    <td><input type="text" placeholder="運動員姓名" style="width:100%;"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                            <!-- 選項將根據填寫的運動員動態決定 -->
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <!-- 更多空白行 -->
+                <tr>
+                    <td class="match-number">9</td>
+                    <td><input type="text" placeholder="運動員姓名" style="width:100%;"></td>
+                    <td><input type="text" placeholder="運動員姓名" style="width:100%;"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+                
+                <tr>
+                    <td class="match-number">10</td>
+                    <td><input type="text" placeholder="運動員姓名" style="width:100%;"></td>
+                    <td><input type="text" placeholder="運動員姓名" style="width:100%;"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td><input type="text" class="score-input" placeholder="11-"></td>
+                    <td>
+                        <select class="winner-select">
+                            <option value="">選擇勝方</option>
+                        </select>
+                    </td>
+                    <td><input type="text" placeholder="備註" style="width:100%;"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <button class="print-button" onclick="window.print()">打印計分紙</button>
+    
+    <div class="footer">
+        <p>中國香港智障人士體育協會乒乓球FB隊內部賽專用計分紙</p>
+        <p>設計：五局三勝制 | 更新日期：2023年11月</p>
+    </div>
+    
+    <script>
+        // 當運動員姓名輸入框內容變化時，更新勝方選項
+        document.addEventListener('DOMContentLoaded', function() {
+            const nameInputs = document.querySelectorAll('input[placeholder="運動員姓名"]');
+            
+            nameInputs.forEach(input => {
+                input.addEventListener('input', function() {
+                    const row = this.closest('tr');
+                    const winnerSelect = row.querySelector('.winner-select');
+                    
+                    // 清除現有選項（保留第一個「選擇勝方」選項）
+                    while (winnerSelect.options.length > 1) {
+                        winnerSelect.remove(1);
+                    }
+                    
+                    // 獲取同一行兩個運動員姓名輸入框的值
+                    const player1Input = row.querySelector('td:nth-child(2) input');
+                    const player2Input = row.querySelector('td:nth-child(3) input');
+                    
+                    const player1Name = player1Input.value.trim();
+                    const player2Name = player2Input.value.trim();
+                    
+                    // 如果姓名不為空，添加到勝方選項
+                    if (player1Name) {
+                        const option1 = document.createElement('option');
+                        option1.value = player1Name;
+                        option1.textContent = player1Name;
+                        winnerSelect.appendChild(option1);
+                    }
+                    
+                    if (player2Name) {
+                        const option2 = document.createElement('option');
+                        option2.value = player2Name;
+                        option2.textContent = player2Name;
+                        winnerSelect.appendChild(option2);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
